@@ -3,10 +3,12 @@ Notice : All syntax is inherently prefixed with '[quar[s]k]'
 Events :
   - `[potion] splash[ing] [(of|with) %potioneffecttypes%]`
   - `linger[ing] potion splash[ing] [with [effect] types %potioneffecttypes*]`
+
 Conditions :
   - `%block% (is|are) [a] wall banner`
   - `%block% (isn't|is not|aren't|are not) [a] wall banner`
   - `%livingentity% (has [got]|has( not|n't) [got]) [(the|a)] %potioneffecttype% [potion] [effect]`
+
 Effects :
   - `apply [(banner|shield)] patterns of %itemstack% to %block%`
   - `apply %itemstack%['s] [(banner|shield)] pattern[s] to %block%`
@@ -16,6 +18,7 @@ Effects :
   - `milk %livingentities%`
   - `link @<.+?`>@ to %object%
   - `apply %potioneffects% to %livingentities%`
+
 Expressions :
   - `[all] [potion] effects (of|on) [(entity|thrown potion|tipped arrow)] %entity%` >> returns a potion effect
   - `[the] beacon fuel[ing] [item] of %block%` >> returns an item stack
