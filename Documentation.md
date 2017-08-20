@@ -7,7 +7,7 @@ Notice : All syntax is inherently prefixed with '[quar[s]k]'
 
 Events :
   - `[potion] splash[ing] [(of|with) %potioneffecttypes%]`
-  - `linger[ing] potion splash[ing] [with [effect] types %potioneffecttypes*]`
+  - `linger[ing] potion splash[ing] [with [effect] types %potioneffecttypes%]`
 
 Conditions :
   - `%block% (is|are) [a] wall banner`
