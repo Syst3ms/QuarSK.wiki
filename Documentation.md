@@ -1,3 +1,8 @@
+QuarSK Documentation
+===
+
+###This is the QuarSK documentation, listing all syntaxes in the addon !
+
 Notice : All syntax is inherently prefixed with '[quar[s]k]'
 
 Events :
